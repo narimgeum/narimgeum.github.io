@@ -405,6 +405,7 @@ table.tb{width:100%;border-collapse:collapse;font-size:15px}
 .lang button:not(.on):hover{color:#fff}
 html[lang=en] .ko-only{display:none!important}
 html[lang=en] .hero h1{font-size:clamp(32px,4vw,56px);letter-spacing:-.03em}
+@media (max-width:960px){.phero .bg.zoom{background-size:auto 175%}}
 /* 커리어 페이지 가독성 */
 #edu .sh,#mkt .sh{flex-direction:column;align-items:flex-start;gap:0}
 #edu .sh .desc,#mkt .sh .desc{max-width:720px!important;line-height:1.75}
@@ -1357,7 +1358,7 @@ p,li,.desc,.txt,.tl .ev span,.info span,.l,.s{text-wrap:pretty}
     about:{g:'about',gt:'ABOUT',t:'프로필',bg:'img/album-dancin.webp'},
     music:{g:'artist',gt:'ARTIST',t:'음악',bg:'https://i.ytimg.com/vi/5UdC2SaVQg8/maxresdefault.jpg'},
     shorts:{g:'artist',gt:'ARTIST',t:'숏폼',bg:'https://i.ytimg.com/vi/imr82MNM7ck/maxresdefault.jpg'},
-    edu:{g:'career',gt:'CAREER',t:'K-POP 교육',bg:'https://i.ytimg.com/vi/G52SsmO2R2E/maxresdefault.jpg'},
+    edu:{g:'career',gt:'CAREER',t:'K-POP 교육',bg:'https://i.ytimg.com/vi/BonCXa_ybVg/maxresdefault.jpg',pos:'center 85%',zoom:1},
     mkt:{g:'career',gt:'CAREER',t:'K-마케팅',bg:'https://i.ytimg.com/vi/9XV0OY2_pgo/maxresdefault.jpg'}
   };
   var GROUPS = {about:['about'],artist:['music','shorts'],career:['edu','mkt']};
@@ -1460,7 +1461,7 @@ p,li,.desc,.txt,.tl .ev span,.info span,.l,.s{text-wrap:pretty}
     [].forEach.call(document.querySelectorAll('.page'), function(s){ s.classList.toggle('on', s.id===id); });
     if (id==='home'){ phero.innerHTML=''; lnb.innerHTML=''; }
     else {
-      phero.innerHTML = '<div class="phero"><div class="bg" style="background-image:url('+p.bg+')"></div><div class="ct">'+
+      phero.innerHTML = '<div class="phero"><div class="bg'+(p.zoom?' zoom':'')+'" style="background-image:url('+p.bg+')'+(p.pos?';background-position:'+p.pos:'')+'"></div><div class="ct">'+
         '<div class="crumb"><a href="#home">HOME</a><span>'+p.gt+'</span><span>'+T(p.t)+'</span></div><div class="eb">'+p.gt+'</div><h1>'+T(p.t)+'</h1>'+(p.d?'<p>'+T(p.d)+'</p>':'')+'</div></div>';
       var sib = GROUPS[p.g];
       lnb.innerHTML = sib.length>1 ? '<nav class="lnb"><div class="ct">'+sib.map(function(s){return '<a href="#'+s+'"'+(s===id?' class="on"':'')+'>'+T(NAMES[s])+'</a>';}).join('')+'</div></nav>' : '';
