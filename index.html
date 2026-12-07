@@ -135,7 +135,7 @@ body.mopen .mnav{transform:none}
 .fan .play{position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.15);opacity:0;transition:.3s}
 .fan .c1:hover .play{opacity:1}
 .hstats{position:absolute;left:0;right:0;bottom:0;z-index:2;border-top:1px solid var(--line)}
-.hstats .ct{display:grid;grid-template-columns:repeat(4,1fr);padding-top:0}
+.hstats .ct{display:grid;grid-template-columns:repeat(5,1fr);padding-top:0}
 .hstats .it{padding:26px 0 30px;border-right:1px solid var(--line);padding-left:24px}
 .hstats .it:first-child{padding-left:0}
 .hstats .it:last-child{border-right:0}
@@ -445,6 +445,7 @@ p,li,.desc,.txt,.tl .ev span,.info span,.l,.s{text-wrap:pretty}
   .hstats .ct{grid-template-columns:repeat(2,1fr)}
   .hstats .it{padding:16px 0 18px 16px!important;border-bottom:1px solid var(--line)}
   .hstats .it:nth-child(2n){border-right:0}
+  .hstats .it:last-child{grid-column:1/-1;border-right:0}
   .hstats .v{font-size:24px}
   .scrolld{display:none}
   .sec{padding:76px 0}
@@ -525,7 +526,7 @@ p,li,.desc,.txt,.tl .ev span,.info span,.l,.s{text-wrap:pretty}
       <div>
         <div class="tag">SINGER-SONGWRITER · PERFORMER</div>
         <h1 data-en="Even on shaky days,&lt;br&gt;I keep &lt;em&gt;my own rhythm&lt;/em&gt;.">흔들리는 마음 위에서도,<br><em>나만의 리듬</em>으로.</h1>
-        <p>동아방송예술대학교 K-POP과 출신 싱어송라이터 금나림입니다. 곡을 쓰고, 안무를 만들고, 무대와 콘텐츠로 직접 전합니다.</p>
+        <p>동아방송예술대학교 K-POP과 출신 싱어송라이터 금나림입니다.<br>곡을 쓰고, 안무를 만들고, 무대와 콘텐츠로 직접 전합니다.</p>
         <div class="cta">
           <button class="btn btn-p" data-yt="5UdC2SaVQg8">▶&nbsp; 최신 뮤직비디오</button>
         </div>
@@ -538,6 +539,7 @@ p,li,.desc,.txt,.tl .ev span,.info span,.l,.s{text-wrap:pretty}
     </div>
     <div class="scrolld"></div>
     <div class="hstats"><div class="ct">
+      <div class="it"><div class="v" data-en="&lt;span class=&quot;count&quot; data-to=&quot;2.5&quot; data-d=&quot;1&quot;&gt;2.5&lt;/span&gt;M"><span class="count" data-to="249.7" data-d="1">249.7</span>만</div><div class="l">Instagram 누적 조회수</div></div>
       <div class="it"><div class="v" data-en="&lt;span class=&quot;count&quot; data-to=&quot;389&quot;&gt;389&lt;/span&gt;K"><span class="count" data-to="38.9" data-d="1">38.9</span>만</div><div class="l">YouTube 누적 조회수</div></div>
       <div class="it"><div class="v" data-en="&lt;span class=&quot;count&quot; data-to=&quot;46.7&quot; data-d=&quot;1&quot;&gt;46.7&lt;/span&gt;K"><span class="count" data-to="4.67" data-d="2">4.67</span>만</div><div class="l">TikTok 누적 좋아요</div></div>
       <div class="it"><div class="v"><span class="count" data-to="2529" data-c="1">2,529</span></div><div class="l">Instagram 팔로워</div></div>
@@ -550,7 +552,7 @@ p,li,.desc,.txt,.tl .ev span,.info span,.l,.s{text-wrap:pretty}
   </div></div>
 
   <div class="sec"><div class="ct">
-    <div class="sh"><div><div class="eb">What I Do</div><h2 class="h2">노래하고, 가르치고,<br>알리는 사람</h2></div><p class="desc" style="max-width:420px">음악 · 교육 · 마케팅, 세 가지 활동을 하고 있어요. 카드를 누르면 자세히 볼 수 있어요.</p></div>
+    <div class="sh"><div><div class="eb">What I Do</div><h2 class="h2">노래하고, 가르치고,<br>알리는 사람</h2></div><p class="desc" style="max-width:420px">음악 · 교육 · 마케팅, 세 가지 활동을 하고 있어요.<br>카드를 누르면 자세히 볼 수 있어요.</p></div>
     <div class="grid g3">
       <a class="pillar" href="#music"><div class="bg" style="background-image:url(img/album-dancin.webp)"></div><div class="in"><div class="no">01 · ARTIST</div><h3>아티스트 · 배우</h3><p>작사·작곡·안무까지 직접 만든 싱글 3장과 뮤직비디오</p><span class="go">음악 보기</span></div></a>
       <a class="pillar" href="#edu"><div class="bg" style="background-image:url(https://i.ytimg.com/vi/G52SsmO2R2E/maxresdefault.jpg)"></div><div class="in"><div class="no">02 · EDUCATION</div><h3>K-POP 교육</h3><p>직접 만든 안무를 남에게 전달해 본 챌린지와 학과 퍼포먼스</p><span class="go">교육 역량 보기</span></div></a>
@@ -835,6 +837,7 @@ p,li,.desc,.txt,.tl .ev span,.info span,.l,.s{text-wrap:pretty}
 (function(){
   /* ---------------- 언어 (KO / EN) ---------------- */
   var EN = {
+"Instagram 누적 조회수": "Instagram total views",
 "K-POP 교육에서 중요한 건 안무를 만들고 남에게 전달하는 능력이에요.": "What matters most in K-POP education is creating choreography and passing it on.",
 "직접 만든 안무로 친구들과 챌린지를 추고, 아이부터 아이돌까지 가르쳐 왔어요.": "I've danced challenges to my own choreography with friends and taught everyone from kids to idols.",
 "2023년부터 꾸준히 댄스 강사로 활동하고 있어요.": "I've been teaching dance steadily since 2023.",
@@ -951,7 +954,8 @@ p,li,.desc,.txt,.tl .ev span,.info span,.l,.s{text-wrap:pretty}
 "뮤직비디오 재생": "Play music video",
 "금나림 프로필 사진": "Profile photo of Narim Geum",
 "그냥 춤을 춰! 앨범 커버": "Dancin' Like It's Mine album cover",
-"동아방송예술대학교 K-POP과 출신 싱어송라이터 금나림입니다. 곡을 쓰고, 안무를 만들고, 무대와 콘텐츠로 직접 전합니다.": "I'm NARIM (Narim Geum), a singer-songwriter trained in the K-POP department at Dong-ah Institute of Media and Arts. I write songs, create choreography, and share them myself on stage and through content.",
+"동아방송예술대학교 K-POP과 출신 싱어송라이터 금나림입니다.": "I'm NARIM (Narim Geum), a singer-songwriter trained in the K-POP department at Dong-ah Institute of Media and Arts.",
+"곡을 쓰고, 안무를 만들고, 무대와 콘텐츠로 직접 전합니다.": "I write songs, create choreography, and share them myself on stage and through content.",
 "▶  최신 뮤직비디오": "▶  Latest music video",
 "YouTube 누적 조회수": "YouTube total views",
 "TikTok 누적 좋아요": "TikTok total likes",
@@ -960,7 +964,8 @@ p,li,.desc,.txt,.tl .ev span,.info span,.l,.s{text-wrap:pretty}
 "금나림": "Narim Geum",
 "노래하고, 가르치고,": "I sing, I teach,",
 "알리는 사람": "and I promote",
-"음악 · 교육 · 마케팅, 세 가지 활동을 하고 있어요. 카드를 누르면 자세히 볼 수 있어요.": "Three sides of my work. Click a card to see more.",
+"음악 · 교육 · 마케팅, 세 가지 활동을 하고 있어요.": "Three sides of my work: music, teaching and marketing.",
+"카드를 누르면 자세히 볼 수 있어요.": "Click a card to see more.",
 "아티스트 · 배우": "Artist · Actor",
 "작사·작곡·안무까지 직접 만든 싱글 3장과 뮤직비디오": "Three singles and music videos, with lyrics, music and choreography by me",
 "음악 보기": "See my music",
